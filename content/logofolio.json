@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "name": "Shatilov & Partners",
+      "caption_en": "Law agency",
+      "caption_ru": "Юридическое агентство",
+      "image": "assets/logofolio/shatilov-1200.webp"
+    },
+    {
+      "name": "ЦЕХ",
+      "caption_en": "Premium seafood supplier",
+      "caption_ru": "Поставщик морепродуктов",
+      "image": "assets/logofolio/tseh-1200.webp"
+    },
+    {
+      "name": "MoonSon",
+      "caption_en": "Beatmaker",
+      "caption_ru": "Битмейкер",
+      "image": "assets/logofolio/moonson-1200.webp"
+    },
+    {
+      "name": "Gulov",
+      "caption_en": "Beat store",
+      "caption_ru": "Магазин битов",
+      "image": "assets/logofolio/gulof-1200.webp"
+    },
+    {
+      "name": "Altyn Polyana",
+      "caption_en": "Fashion boutique",
+      "caption_ru": "Бутик одежды",
+      "image": "assets/logofolio/altyn-polyana-1200.webp"
+    },
+    {
+      "name": "Albertoni",
+      "caption_en": "Concept",
+      "caption_ru": "Концепт",
+      "image": "assets/logofolio/albertoni-1200.webp"
+    },
+    {
+      "name": "Леонеа",
+      "caption_en": "Concept",
+      "caption_ru": "Концепт",
+      "image": "assets/logofolio/leonea-1200.webp"
+    },
+    {
+      "name": "Artmail",
+      "caption_en": "Concept",
+      "caption_ru": "Концепт",
+      "image": "assets/logofolio/artmail-1200.webp"
+    },
+    {
+      "name": "The Swift.",
+      "caption_en": "Sports goods · concept",
+      "caption_ru": "Спорттовары · концепт",
+      "image": "assets/logofolio/swift-1200.webp"
+    }
+  ]
+}

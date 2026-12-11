@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "name": "Twitch streamer squad banner",
+      "kind": "motion",
+      "image": "",
+      "video": "assets/artworks/squad.mp4"
+    },
+    {
+      "name": "RSI GARANT — New Year avatar",
+      "kind": "motion",
+      "image": "",
+      "video": "assets/artworks/ny.mp4"
+    },
+    {
+      "name": "ARIADNA — Telegram avatar",
+      "kind": "motion",
+      "image": "",
+      "video": "assets/artworks/ariadna.mp4"
+    },
+    {
+      "name": "Doomsday",
+      "kind": "commissioned",
+      "image": "assets/artworks/doomsday-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Avan Play",
+      "kind": "commissioned",
+      "image": "assets/artworks/avan-play-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Ice Vision — Planet",
+      "kind": "commissioned",
+      "image": "assets/artworks/icevision-planet-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Joji",
+      "kind": "personal",
+      "image": "assets/artworks/joji-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Joji — Come Thru",
+      "kind": "personal",
+      "image": "assets/artworks/joji-come-thru-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Grimes",
+      "kind": "personal",
+      "image": "assets/artworks/grimes-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Ludit",
+      "kind": "personal",
+      "image": "assets/artworks/ludit-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "COVID-19",
+      "kind": "personal",
+      "image": "assets/artworks/covid-19-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Этнос",
+      "kind": "personal",
+      "image": "assets/artworks/ethnos-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Untitled",
+      "kind": "personal",
+      "image": "assets/artworks/castle-1200.webp",
+      "video": ""
+    },
+    {
+      "name": "Untitled",
+      "kind": "personal",
+      "image": "assets/artworks/untitled-1200.webp",
+      "video": ""
+    }
+  ]
+}

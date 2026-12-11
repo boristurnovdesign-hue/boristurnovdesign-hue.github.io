@@ -1,0 +1,387 @@
+{
+  "projects": [
+    {
+      "id": "fishday",
+      "published": true,
+      "layout": "stack",
+      "year": "2024—2025",
+      "tags": [
+        "branding",
+        "print",
+        "social"
+      ],
+      "bg": "#2b25a6",
+      "ink": "#ffffff",
+      "ratio": "16/9",
+      "video": "",
+      "slides": [
+        "assets/fishday/01-1600.webp",
+        "assets/fishday/02-1600.webp",
+        "assets/fishday/03-1600.webp",
+        "assets/fishday/04-1600.webp",
+        "assets/fishday/05-1600.webp",
+        "assets/fishday/06-1600.webp",
+        "assets/fishday/07-1600.webp",
+        "assets/fishday/08-1600.webp",
+        "assets/fishday/09-1600.webp"
+      ],
+      "title_en": "FishDay",
+      "sub_en": "Carrying a cold, clean mark through a whole store, its vans and four social networks",
+      "text_en": "FishDay is a seafood and Asian grocery store in Kazan, launched by ЦЕХ — a premium seafood supplier for restaurants. The idea: restaurant-grade product at a fair retail price.\n\nThe logo already existed: the word FishDay forms a shopping bag with a fish inside it. My job was everything else — turn that mark into a full visual system and carry it to every touchpoint.",
+      "did_en": [
+        "Visual identity and usage rules built around the existing logo",
+        "In-store branding and navigation across seafood, Asian groceries and everyday products",
+        "Vehicle branding",
+        "Billboards, posters and print promo",
+        "Social media design and content for Telegram, VK, Instagram and TikTok",
+        "Ad creatives for paid campaigns on all four platforms"
+      ],
+      "result_en": "",
+      "note_en": "",
+      "title_ru": "FishDay",
+      "sub_ru": "Холодный, чистый знак на весь магазин, фургоны и четыре соцсети",
+      "text_ru": "FishDay — магазин морепродуктов и азиатских продуктов в Казани, дочерний проект «ЦЕХа», премиального поставщика морепродуктов для ресторанов. Идея — ресторанное качество по честной розничной цене.\n\nЛоготип был готов до меня: слово FishDay складывается в пакет с ручкой, внутри — рыба. Моя задача — развить этот образ в целостную систему и перенести его на все точки контакта.",
+      "did_ru": [
+        "Фирменный стиль и правила на базе существующего логотипа",
+        "Брендирование и навигация в магазине для морепродуктов, азиатских и повседневных товаров",
+        "Брендирование автомобилей",
+        "Билборды, постеры и печатная реклама",
+        "Оформление и ведение Telegram, VK, Instagram и TikTok",
+        "Рекламные креативы для кампаний на всех четырёх площадках"
+      ],
+      "result_ru": "",
+      "note_ru": ""
+    },
+    {
+      "id": "rsi-garant",
+      "published": true,
+      "layout": "side-r",
+      "year": "2025—now",
+      "tags": [
+        "branding",
+        "print"
+      ],
+      "bg": "#3a0f1b",
+      "ink": "#f6ecef",
+      "ratio": "16/10",
+      "video": "",
+      "slides": [
+        "assets/rsi-garant/01-1600.webp",
+        "assets/rsi-garant/02-1600.webp",
+        "assets/rsi-garant/03-1600.webp",
+        "assets/rsi-garant/04-1600.webp",
+        "assets/rsi-garant/05-1600.webp",
+        "assets/rsi-garant/06-1600.webp",
+        "assets/rsi-garant/07-1600.webp",
+        "assets/rsi-garant/08-1600.webp",
+        "assets/rsi-garant/09-1600.webp",
+        "assets/rsi-garant/10-1600.webp"
+      ],
+      "title_en": "RSI GARANT",
+      "sub_en": "Making a cross-border payments company look trustworthy before the first transfer",
+      "text_en": "RSI GARANT handles international payments and transfers for individuals and businesses: invoices in currencies worldwide and crypto exchange.\n\nSince 2025 I've been the company's graphic designer and own its entire visual presence: from a Telegram avatar to a full trade-show stand. The challenge is consistency — dozens of formats, one calm and reliable brand.",
+      "did_en": [
+        "Brand refresh 2026",
+        "Exhibition stand, reception counter and roll-ups for ЦИФКОМ 2026",
+        "Booklets, several editions",
+        "Business cards, postcards, poster series 2026",
+        "Branded chocolate packaging for client gifts",
+        "Merch, 3D renders and presentation infographics"
+      ],
+      "result_en": "Tested with an audience study and three focus groups (120 people): 81% preferred the new design, 53% became interested in the services, over 5% later became clients.",
+      "note_en": "",
+      "title_ru": "RSI GARANT",
+      "sub_ru": "Как сделать компанию международных платежей надёжной на вид ещё до первого перевода",
+      "text_ru": "RSI GARANT — международные платежи и переводы для физических и юридических лиц: инвойсы в валютах разных стран и криптообмен.\n\nС 2025 года я графический дизайнер компании и отвечаю за весь её визуальный образ: от аватара в Telegram до выставочного стенда. Главная сложность — единство: десятки форматов и один спокойный, надёжный бренд.",
+      "did_ru": [
+        "Обновление айдентики 2026",
+        "Выставочный стенд, стойка и роллапы для ЦИФКОМ 2026",
+        "Буклеты, несколько тиражей",
+        "Визитки, открытки, серия постеров 2026",
+        "Упаковка фирменного шоколада для подарков клиентам",
+        "Мерч, 3D-рендеры и инфографика для презентаций"
+      ],
+      "result_ru": "Проверено исследованием аудитории и тремя фокус-группами (120 человек): 81% выбрали новый дизайн, 53% заинтересовались услугами, более 5% позже стали клиентами.",
+      "note_ru": ""
+    },
+    {
+      "id": "shatilov",
+      "published": true,
+      "layout": "side",
+      "year": "2025—2026",
+      "tags": [
+        "branding"
+      ],
+      "bg": "#e4e1dc",
+      "ink": "#231e1b",
+      "ratio": "16/10",
+      "video": "",
+      "slides": [
+        "assets/shatilov/01-1600.webp",
+        "assets/shatilov/02-1600.webp",
+        "assets/shatilov/03-1600.webp",
+        "assets/shatilov/04-1600.webp",
+        "assets/shatilov/05-1600.webp"
+      ],
+      "title_en": "Shatilov & Partners",
+      "sub_en": "A law agency's identity built around the document, not the website",
+      "text_en": "In law, visuals directly affect trust: loud design looks unserious, dated clichés look out of touch. The agency carries its founder's name, so the brand had to signal personal responsibility as well as order.\n\nClients see contracts and opinions far more often than a website, so the header and footer of every document became part of the brand.",
+      "did_en": [
+        "Logo designed for legibility and a strict business character",
+        "Identity principles: composition, accents, hierarchy",
+        "Palette and a type pair for brand materials and dense legal text",
+        "Document template for contracts, certificates and legal opinions"
+      ],
+      "result_en": "The template is now used across all of the agency's client documents.",
+      "note_en": "",
+      "title_ru": "Shatilov & Partners",
+      "sub_ru": "Айдентика юридического агентства, построенная вокруг документа, а не сайта",
+      "text_ru": "В юридической сфере визуальный язык напрямую влияет на доверие: пёстрые решения выглядят несерьёзно, устаревшие штампы — оторванными от рынка. Агентство носит имя основателя, поэтому бренд должен был передавать и порядок, и личную ответственность.\n\nДоговоры и заключения клиент видит чаще, чем сайт, поэтому шапка и подвал каждого документа стали частью бренда.",
+      "did_ru": [
+        "Логотип с упором на читаемость и строгий деловой характер",
+        "Принципы айдентики: композиция, акценты, иерархия",
+        "Палитра и шрифтовая пара для брендовых материалов и плотного делового текста",
+        "Шаблон документов для договоров, справок и заключений"
+      ],
+      "result_ru": "Шаблон используется во всех документах агентства для клиентов.",
+      "note_ru": ""
+    },
+    {
+      "id": "av1bdv",
+      "published": true,
+      "layout": "stack-r",
+      "year": "2026",
+      "tags": [
+        "3d"
+      ],
+      "bg": "#140b24",
+      "ink": "#f1ebff",
+      "ratio": "16/9",
+      "video": "assets/av1bdv/reel.mp4",
+      "slides": [
+        "assets/av1bdv/01-1600.webp",
+        "assets/av1bdv/02-1600.webp",
+        "assets/av1bdv/03-1600.webp"
+      ],
+      "title_en": "AV1BDV",
+      "sub_en": "A Twitch intro screen that looks like a 2000s video game",
+      "text_en": "The brief: an animated 3D banner — the waiting screen viewers see before the stream starts — styled after 2000s games. The client sent a few of his own photos and a “vibe list” of screenshots from old games.\n\nI modelled the character, textured the room and animated the scene in Blender. The case goes from the final loop back to the modelling and textures behind it.",
+      "did_en": [
+        "Reference board and art direction",
+        "Character modelling and textures in Blender",
+        "Looping animation for the pre-stream screen"
+      ],
+      "result_en": "",
+      "note_en": "",
+      "title_ru": "AV1BDV",
+      "sub_ru": "Заставка для стрима на Twitch в духе игр 2000-х",
+      "text_ru": "Задача — анимированный 3D-баннер-заставка, который зрители видят в ожидании запуска стрима, в стилистике игр 2000-х. Клиент прислал несколько своих фотографий и «вайб»-лист из скринов старых игр.\n\nСмоделировал персонажа, затекстурировал комнату и анимировал сцену в Blender. Кейс идёт от финального лупа к моделингу и текстурам.",
+      "did_ru": [
+        "Подборка референсов и арт-дирекшн",
+        "Моделинг персонажа и текстуры в Blender",
+        "Зацикленная анимация для заставки перед стримом"
+      ],
+      "result_ru": "",
+      "note_ru": ""
+    },
+    {
+      "id": "fix-price",
+      "published": true,
+      "layout": "side-r",
+      "year": "2026",
+      "tags": [
+        "concepts",
+        "branding"
+      ],
+      "bg": "#8cc63f",
+      "ink": "#0b2a6b",
+      "ratio": "16/10",
+      "video": "assets/fix-price/reel.mp4",
+      "slides": [
+        "assets/fix-price/01-1600.webp",
+        "assets/fix-price/02-1600.webp",
+        "assets/fix-price/03-1600.webp",
+        "assets/fix-price/04-1600.webp"
+      ],
+      "title_en": "Fix Price",
+      "sub_en": "A shopping basket of tiles that hides the brand's initials",
+      "text_en": "A design exercise sparked by a Threads post about rethinking big-retail identities. The scope is the mark only.\n\nThe gaps between a basket's bars form a grid, and that grid became the logo's structure. The silhouette reads as P; a colour accent on the lower arc reveals an F inside the same contour.",
+      "did_en": [
+        "Mark concept",
+        "Construction grid",
+        "Colour versions",
+        "Sticker mockups"
+      ],
+      "result_en": "",
+      "note_en": "Self-initiated concept. Not affiliated with Fix Price.",
+      "title_ru": "Fix Price",
+      "sub_ru": "Корзина из плиток, в которой спрятаны инициалы бренда",
+      "text_ru": "Дизайн-упражнение, начавшееся с поста в Threads о переосмыслении айдентики крупного ритейла. Задача ограничена знаком.\n\nПространство между прутьями корзины образует сетку, она и стала структурой логотипа. Силуэт читается как P, а цветовой акцент на нижней дуге проявляет в том же контуре F.",
+      "did_ru": [
+        "Концепт знака",
+        "Модульная сетка",
+        "Цветовые версии",
+        "Мокапы стикеров"
+      ],
+      "result_ru": "",
+      "note_ru": "Самостоятельный концепт. Не связан с компанией Fix Price."
+    },
+    {
+      "id": "swift",
+      "published": true,
+      "layout": "stack",
+      "year": "2025",
+      "tags": [
+        "concepts",
+        "branding"
+      ],
+      "bg": "#a50c0c",
+      "ink": "#ffffff",
+      "ratio": "16/9",
+      "video": "",
+      "slides": [
+        "assets/swift/01-1600.webp",
+        "assets/swift/02-1600.webp",
+        "assets/swift/03-1600.webp",
+        "assets/swift/04-1600.webp",
+        "assets/swift/05-1600.webp"
+      ],
+      "title_en": "The Swift.",
+      "sub_en": "A sports brand that moves like the bird it's named after",
+      "text_en": "A concept identity for a sports goods brand. The mark is a swift in a sharp dive — one continuous line that reads as speed before you read the name.\n\nDeep charcoal running into energetic red carries the motion across posters, an app icon and business cards.",
+      "did_en": [
+        "Logo and app icon",
+        "Palette: charcoal to red",
+        "Campaign poster",
+        "Business cards",
+        "Display type exploration"
+      ],
+      "result_en": "",
+      "note_en": "Self-initiated concept.",
+      "title_ru": "The Swift.",
+      "sub_ru": "Спортивный бренд, который двигается как птица из его названия",
+      "text_ru": "Концепт айдентики для бренда спортивных товаров. Знак — стриж в резком пике: одна непрерывная линия, которая читается как скорость раньше, чем название.\n\nПереход от глубокого графитового к энергичному красному переносит это движение на постеры, иконку приложения и визитки.",
+      "did_ru": [
+        "Логотип и иконка приложения",
+        "Палитра: от графитового к красному",
+        "Рекламный постер",
+        "Визитки",
+        "Поиск акцидентного шрифта"
+      ],
+      "result_ru": "",
+      "note_ru": "Самостоятельный концепт."
+    },
+    {
+      "id": "customsb",
+      "published": true,
+      "layout": "side",
+      "year": "2025",
+      "tags": [
+        "print"
+      ],
+      "bg": "#f2c230",
+      "ink": "#111111",
+      "ratio": "16/10",
+      "video": "",
+      "slides": [
+        "assets/customsb/01-1600.webp",
+        "assets/customsb/02-1600.webp",
+        "assets/customsb/03-1600.webp",
+        "assets/customsb/04-1600.webp",
+        "assets/customsb/05-1600.webp"
+      ],
+      "title_en": "CustomBoxSpb",
+      "sub_en": "A business card die-cut in the shape of a Porsche",
+      "text_en": "CustomBoxSpb is a car detailing and tuning studio in Saint Petersburg, and this card was its very first order. The card had to have a memorable shape and stay with customers after a visit to the studio.\n\nSo the card became the car: a die-cut Porsche silhouette carrying the studio's name. I started with a type search, developed three directions and took one to the final card.",
+      "did_en": [
+        "Type search",
+        "Three card directions",
+        "Final die-cut card, printed with holographic foil"
+      ],
+      "result_en": "",
+      "note_en": "",
+      "title_ru": "CustomBoxSpb",
+      "sub_ru": "Визитка с фигурной вырубкой в форме Porsche",
+      "text_ru": "CustomBoxSpb — студия детейлинга и тюнинга автомобилей в Санкт-Петербурге, и эта визитка стала её первым заказом. Визитка должна была иметь запоминающуюся форму и оставаться в памяти после визита в сервис.\n\nПоэтому визитка стала машиной: фигурная вырубка в форме Porsche с названием студии. Начал с поиска шрифта, разработал три направления и довёл одно до финальной визитки.",
+      "did_ru": [
+        "Поиск шрифта",
+        "Три направления визитки",
+        "Финальная визитка с вырубкой и голографической фольгой"
+      ],
+      "result_ru": "",
+      "note_ru": ""
+    },
+    {
+      "id": "vpn-ad",
+      "published": true,
+      "layout": "stack-r",
+      "year": "2026",
+      "tags": [
+        "3d",
+        "social"
+      ],
+      "bg": "#120c33",
+      "ink": "#8fe9ff",
+      "ratio": "16/5",
+      "video": "assets/vpn-ad/reel.mp4",
+      "slides": [],
+      "title_en": "KeyJ VPN",
+      "sub_en": "An animated 3D banner for a VPN service's TikTok",
+      "text_en": "A short 3D loop for KeyJ VPN, built to stop the scroll in the first second.",
+      "did_en": [
+        "3D scene and animation",
+        "Loop for social media"
+      ],
+      "result_en": "",
+      "note_en": "",
+      "title_ru": "KeyJ VPN",
+      "sub_ru": "Анимированный 3D-баннер для TikTok VPN-сервиса",
+      "text_ru": "Короткий 3D-луп для KeyJ VPN, который должен остановить скролл в первую секунду.",
+      "did_ru": [
+        "3D-сцена и анимация",
+        "Луп для соцсетей"
+      ],
+      "result_ru": "",
+      "note_ru": ""
+    },
+    {
+      "id": "yart",
+      "published": true,
+      "layout": "side-r",
+      "year": "2025",
+      "tags": [
+        "print"
+      ],
+      "bg": "#f1dede",
+      "ink": "#3a2b26",
+      "ratio": "16/10",
+      "video": "",
+      "slides": [
+        "assets/yart/01-1600.webp",
+        "assets/yart/02-1600.webp",
+        "assets/yart/03-1600.webp",
+        "assets/yart/04-1600.webp"
+      ],
+      "title_en": "YART",
+      "sub_en": "Gift certificates in three colours and three denominations",
+      "text_en": "Gift certificates and their social posts for YART, designed within its existing identity. The logo is another designer's work.",
+      "did_en": [
+        "Certificates: 5 000, 10 000, 15 000",
+        "Envelope and insert",
+        "Instagram post and stories"
+      ],
+      "result_en": "",
+      "note_en": "",
+      "title_ru": "YART",
+      "sub_ru": "Подарочные сертификаты в трёх цветах и трёх номиналах",
+      "text_ru": "Подарочные сертификаты и посты к ним для YART в рамках существующего фирменного стиля. Логотип — работа другого дизайнера.",
+      "did_ru": [
+        "Сертификаты: 5 000, 10 000, 15 000",
+        "Конверт и вкладыш",
+        "Пост и сторис в Instagram"
+      ],
+      "result_ru": "",
+      "note_ru": ""
+    }
+  ]
+}

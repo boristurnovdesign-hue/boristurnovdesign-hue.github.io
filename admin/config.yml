@@ -1,0 +1,145 @@
+# Admin panel for boristurnov.com — Sveltia CMS
+# Sign in: "Sign In with Token" (fine-grained GitHub token, this repo only, Contents: Read and write).
+backend:
+  name: github
+  repo: boristurnovdesign-hue/boristurnovdesign-hue.github.io
+  branch: main
+  commit_messages:
+    update: "Update {{collection}} via admin"
+    uploadMedia: "Upload {{path}} via admin"
+
+site_url: https://boristurnov.com
+display_url: https://boristurnov.com
+logo_url: /assets/favicon.svg
+
+# Uploaded originals (JPG/PNG/MP4). GitHub Actions makes WebP 800/1600/2400 and video posters on publish.
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - name: projects
+    label: "Кейсы"
+    files:
+      - name: projects
+        label: "Все кейсы (порядок = порядок на сайте)"
+        file: content/projects.json
+        format: json
+        fields:
+          - name: projects
+            label: "Кейсы"
+            label_singular: "Кейс"
+            widget: list
+            summary: "{{fields.title_ru}} · {{fields.year}}"
+            collapsed: true
+            fields:
+              - { name: id, label: "ID (латиницей, без пробелов: my-case)", widget: string, pattern: ['^[a-z0-9-]+$', "Только строчные латинские буквы, цифры и дефис"] }
+              - { name: published, label: "Показывать на сайте", widget: boolean, default: true }
+              - { name: year, label: "Год (2025 или 2025—2026, для текущей работы 2025—now)", widget: string }
+              - name: tags
+                label: "Теги"
+                widget: select
+                multiple: true
+                options:
+                  - { label: "Брендинг", value: branding }
+                  - { label: "Полиграфия", value: print }
+                  - { label: "3D и моушн", value: 3d }
+                  - { label: "Соцсети", value: social }
+                  - { label: "Концепт", value: concepts }
+              - name: layout
+                label: "Раскладка на главной"
+                widget: select
+                default: stack
+                options:
+                  - { label: "Слайдер на всю ширину, заголовок слева", value: stack }
+                  - { label: "Слайдер на всю ширину, заголовок справа", value: stack-r }
+                  - { label: "Текст слева, визуал справа", value: side }
+                  - { label: "Визуал слева, текст справа", value: side-r }
+              - { name: bg, label: "Цвет фона секции", widget: color, default: "#111111" }
+              - { name: ink, label: "Цвет текста секции", widget: color, default: "#ffffff" }
+              - name: ratio
+                label: "Пропорции слайдов"
+                widget: select
+                default: "16/9"
+                options: ["16/9", "16/10", "4/3", "1/1", "4/5", "16/5"]
+              - { name: video, label: "Видео первым слайдом (MP4, до 15 сек)", widget: file, required: false }
+              - name: slides
+                label: "Картинки слайдера (JPG/PNG, ~2400 px по длинной стороне)"
+                widget: list
+                field: { name: image, label: "Картинка", widget: image }
+              - { name: title_en, label: "Название (EN)", widget: string }
+              - { name: title_ru, label: "Название (RU)", widget: string }
+              - { name: sub_en, label: "Фраза после названия (EN)", widget: string }
+              - { name: sub_ru, label: "Фраза после названия (RU)", widget: string }
+              - { name: text_en, label: "Текст (EN) — абзацы через пустую строку", widget: text }
+              - { name: text_ru, label: "Текст (RU) — абзацы через пустую строку", widget: text }
+              - { name: did_en, label: "Что сделал (EN)", widget: list, field: { name: item, label: "Пункт", widget: string } }
+              - { name: did_ru, label: "Что сделал (RU)", widget: list, field: { name: item, label: "Пункт", widget: string } }
+              - { name: result_en, label: "Результат (EN)", widget: text, required: false }
+              - { name: result_ru, label: "Результат (RU)", widget: text, required: false }
+              - { name: note_en, label: "Пометка (EN), например «Self-initiated concept»", widget: string, required: false }
+              - { name: note_ru, label: "Пометка (RU)", widget: string, required: false }
+
+  - name: logofolio
+    label: "Логофолио"
+    files:
+      - name: logofolio
+        label: "Логотипы"
+        file: content/logofolio.json
+        format: json
+        fields:
+          - name: items
+            label: "Логотипы"
+            label_singular: "Логотип"
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Название", widget: string }
+              - { name: caption_en, label: "Подпись (EN)", widget: string, required: false }
+              - { name: caption_ru, label: "Подпись (RU)", widget: string, required: false }
+              - { name: image, label: "Картинка (квадрат)", widget: image }
+
+  - name: artworks
+    label: "Диджитал-арт и моушн"
+    files:
+      - name: artworks
+        label: "Работы"
+        file: content/artworks.json
+        format: json
+        fields:
+          - name: items
+            label: "Работы"
+            label_singular: "Работа"
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Название", widget: string }
+              - name: kind
+                label: "Тип"
+                widget: select
+                options:
+                  - { label: "На заказ", value: commissioned }
+                  - { label: "Личное", value: personal }
+                  - { label: "Моушн", value: motion }
+              - { name: image, label: "Картинка (квадрат)", widget: image, required: false }
+              - { name: video, label: "Видео (для моушна, MP4)", widget: file, required: false }
+
+  - name: site
+    label: "Обо мне и опыт"
+    files:
+      - name: site
+        label: "Обо мне и опыт"
+        file: content/site.json
+        format: json
+        fields:
+          - { name: about_en, label: "Обо мне (EN), абзацы", widget: list, field: { name: p, label: "Абзац", widget: text } }
+          - { name: about_ru, label: "Обо мне (RU), абзацы", widget: list, field: { name: p, label: "Абзац", widget: text } }
+          - name: experience
+            label: "Опыт"
+            widget: list
+            summary: "{{fields.company}}"
+            fields:
+              - { name: company, label: "Компания", widget: string }
+              - { name: role_en, label: "Роль (EN)", widget: string }
+              - { name: role_ru, label: "Роль (RU)", widget: string }
+              - { name: years_en, label: "Годы (EN)", widget: string }
+              - { name: years_ru, label: "Годы (RU)", widget: string }

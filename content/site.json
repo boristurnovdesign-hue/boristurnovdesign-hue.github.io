@@ -1,0 +1,35 @@
+{
+  "about_en": [
+    "I'm Mikhail Borisov, also known as Boris Turnov — a graphic designer working across branding, print, social media and 3D.",
+    "Since 2025 I've been in-house at RSI GARANT, where I own the whole visual identity. Before that I built the brand system for FishDay in Kazan.",
+    "I like projects where one idea has to hold together across dozens of formats — from a business card to a trade-show stand to a TikTok ad."
+  ],
+  "about_ru": [
+    "Я Михаил Борисов, также известный как Борис Турнов, — графический дизайнер: брендинг, полиграфия, соцсети и 3D.",
+    "С 2025 года работаю в штате RSI GARANT и отвечаю за весь визуальный образ компании. До этого строил бренд-систему FishDay в Казани.",
+    "Люблю проекты, где одна идея должна работать в десятках форматов — от визитки до выставочного стенда и рекламы в TikTok."
+  ],
+  "experience": [
+    {
+      "company": "RSI GARANT",
+      "role_en": "Graphic designer, in-house",
+      "role_ru": "Графический дизайнер в штате",
+      "years_en": "2025 — now",
+      "years_ru": "2025 — сейчас"
+    },
+    {
+      "company": "FishDay",
+      "role_en": "Brand & social media designer",
+      "role_ru": "Дизайнер бренда и соцсетей",
+      "years_en": "2024 — 2025",
+      "years_ru": "2024 — 2025"
+    },
+    {
+      "company": "Freelance",
+      "role_en": "Brand, print & 3D design",
+      "role_ru": "Брендинг, полиграфия и 3D",
+      "years_en": "2015 — now",
+      "years_ru": "2015 — сейчас"
+    }
+  ]
+}
